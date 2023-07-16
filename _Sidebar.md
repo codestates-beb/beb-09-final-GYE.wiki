@@ -1,6 +1,5 @@
-- Overview
-- Team
-  - Introduction
-  - Rule
-- Requirements
-- Product
+- [Home]()
+- [Team](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Team)
+  - [Rule]()
+- [Requirements]()
+- [Product]()
