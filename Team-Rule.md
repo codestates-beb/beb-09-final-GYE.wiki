@@ -25,8 +25,17 @@ git branch -d <branchname>
 ```
 
 #### 2. Commit
-- 줄바꿈을 통해 제목과 본문을 구분하세요.
 - 제목에 대문자를 사용하세요.
+- 제목은 다음과 같은 단어들로 시작할 수 있습니다.
+```
+Fix/Correct
+Add
+Remove/Clean/Eliminate
+Update/Improve
+Refactor (전면수정)
+Simplify
+...
+- 본문이 필요하다면 줄바꿈을 통해 제목과 본문을 구분하세요.
 - 본문은 어떻게 대신 **무엇을**, **왜**를 설명하는데 사용하세요.
 
 
