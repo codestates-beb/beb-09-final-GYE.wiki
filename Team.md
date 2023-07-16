@@ -1,5 +1,5 @@
 ## Introduction
----
+
 #### JinSan (Team Leader)
 - Position: 
 - Stack: 
@@ -16,9 +16,9 @@
 - Position: 
 - Stack: 
 
-
-## Rule
 ---
+## Rule
+
 #### Git
 ##### 1. Branch
 - 
