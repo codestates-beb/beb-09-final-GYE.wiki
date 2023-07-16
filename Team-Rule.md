@@ -42,7 +42,7 @@ Simplify
 
 ## Code Style
 
-- JavaScript Standard Style을 따르세요. [](https://standardjs.com/rules-kokr.html)
+- [JavaScript Standard Style](https://standardjs.com/rules-kokr.html)을 따르세요.
 - 강제하기 위해 ESLint를 사용하세요.
 
 
