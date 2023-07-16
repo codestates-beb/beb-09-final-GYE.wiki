@@ -1,33 +1,15 @@
-## Introduction
-
-#### JinSan (Team Leader)
+## JinSan (Team Leader)
 - Position: 
 - Stack: 
 
-#### SungHwan
+## SungHwan
 - Position: 
 - Stack: 
 
-#### ChaeWon
+## ChaeWon
 - Position: 
 - Stack: 
 
-#### DongWook
+## DongWook
 - Position: 
 - Stack: 
-
-
-## Rule
-
-#### Git
-##### 1. Branch
-- 
-##### 2. Commit
-- 
-
-#### Workflow
-##### 1. Leader
-- 
-##### 2. Member
-
-#### Meeting
