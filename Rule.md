@@ -4,17 +4,25 @@
 - dev에서 브랜치를 만드세요.
 - feature 브랜치에서 작업하세요.
 - 개발한 기능을 푸시하고 PR을 만들기 전에 로컬 dev 브랜치를 업데이트하고, 리베이스를 진행하세요.
-`git checkout dev`
-`git pull`
-`git checkout <branchname>`
-`git rebase -i --autosquash dev`
+```
+git checkout dev
+git pull
+git checkout <branchname>
+git rebase -i --autosquash dev
+```
 - 충돌이 발생하면, 충돌을 해결하고 리베이스를 계속하세요.
-`git add .`
-`git rebase --continue`
+```
+git add .
+git rebase --continue
+```
 - 브랜치를 푸시하세요. 리베이스는 이력을 변경시키므로 -f를 사용해야합니다.
-`git push -f`
+```
+git push -f
+```
 - PR을 진행하고 모든 작업이 끝났다면 로컬 feature 브랜치는 지우세요.
-`git branch -d <branchname>`
+```
+git branch -d <branchname>
+```
 
 #### 2. Commit
 - 줄바꿈을 통해 제목과 본문을 구분하세요.
