@@ -40,6 +40,12 @@ Simplify
 - 본문은 어떻게 대신 **무엇을**, **왜**를 설명하는데 사용하세요.
 
 
+## Code Style
+
+- JavaScript Standard Style을 따르세요. [](https://standardjs.com/rules-kokr.html)
+- 강제하기 위해 ESLint를 사용하세요.
+
+
 ## Meeting
 
 #### 1. 정규 회의
