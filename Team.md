@@ -1,6 +1,6 @@
 ## Introduction
 
-#### ==JinSan (Team Leader)==
+#### JinSan (Team Leader)
 - Position: 
 - Stack: 
 
