@@ -1,6 +1,6 @@
 - Team
   - [Member](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Team-Member)
-  - [Rule](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Rule)
+  - [Rule](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Team-Rule)
 - Requirements
   - [Bare Minimum]()
   - [Recommended]()
