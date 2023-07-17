@@ -3,7 +3,8 @@
   - [Rule](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Team-Rule)
 - Requirements
   - [Bare Minimum](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Requirements-Bare-Minimum)
-  - [Recommended](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Requirements-Bare-Minimum)  - [Advanced]()
+  - [Recommended](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Requirements-Recommended)
+  - [Advanced](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Requirements-Advanced)
 - Smart-Contract
   - [d]()
 - Front-End
