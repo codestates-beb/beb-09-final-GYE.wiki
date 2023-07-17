@@ -6,7 +6,7 @@
   - [Recommended](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Requirements-Recommended)
   - [Advanced](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Requirements-Advanced)
 - Smart-Contract
-  - [d]()
+  - [Token Economy](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Token-Economy)
 - Front-End
   - [Wireframe]()
   - [UI/UX]()
