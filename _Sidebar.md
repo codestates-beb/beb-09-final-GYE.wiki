@@ -8,8 +8,8 @@
 - Smart-Contract
   - [Token Economy](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Token-Economy)
 - Front-End
-  - [Wireframe]()
+  - [Wireframe](https://github.com/codestates-beb/beb-09-final-GYE/wiki/Wireframe)
   - [UI/UX]()
 - Back-End
-  - [DB Schema]()
+  - [DB Schema](https://github.com/codestates-beb/beb-09-final-GYE/wiki/DB-Schema)
   - [API Docs]()
