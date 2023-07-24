@@ -1,6 +1,12 @@
 ## Git
 
 #### 1. Workflow
+```
+git clone <repository>
+git remote -v
+git remote add upstream https://github.com/codestates-beb/beb-09-final-GYE.git
+```
+
 - dev에서 브랜치를 만드세요.
 - feature 브랜치에서 작업하세요.
 - 개발한 기능을 푸시하고 PR을 만들기 전에 로컬 dev 브랜치를 업데이트하고, 리베이스를 진행하세요.
