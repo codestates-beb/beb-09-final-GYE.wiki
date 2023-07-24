@@ -1,6 +1,7 @@
 ## Git
 
 #### 1. Workflow
+- 초기 repository 설정
 ```
 git clone <repository>
 git remote -v
