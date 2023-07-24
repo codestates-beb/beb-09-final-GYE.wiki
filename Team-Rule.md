@@ -47,6 +47,21 @@ Simplify
 - 본문은 어떻게 대신 **무엇을**, **왜**를 설명하는데 사용하세요.
 
 
+## Folder Structure
+
+#### 1. Front-end
+- `pages`: 웹페이지의 페이지들
+- `components`: 페이지 내의 컴포넌트
+- `assets`: font 및 image
+- `utils`: 유틸 함수
+- `api`: API 함수
+
+#### 2. Back-end
+- `models`: DB 스키마 정의
+- `routes`: API route를 정의
+- `controllers`: 요청과 응답에 대한 로직을 담당
+
+
 ## Code Style
 
 - [JavaScript Standard Style](https://standardjs.com/rules-kokr.html)을 따르세요.
