@@ -13,7 +13,7 @@ git remote add upstream https://github.com/codestates-beb/beb-09-final-GYE.git
 - 개발한 기능을 푸시하고 PR을 만들기 전에 로컬 dev 브랜치를 업데이트하고, 리베이스를 진행하세요.
 ```
 git checkout dev
-git pull
+git pull upstream dev
 git checkout <branchname>
 git rebase -i --autosquash dev
 ```
